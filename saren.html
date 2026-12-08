@@ -1,0 +1,1197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Premium rubber manufacturing company specializing in O-rings, oil seals, diaphragms, V seals and custom rubber products.">
+<title>RubberTech Industries | Rubber Manufacturing</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f8fafc;
+    color: #172033;
+}
+
+:root {
+    --primary: #102c46;
+    --secondary: #e76b27;
+    --dark: #091827;
+    --light: #f1f5f9;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NAVBAR */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.navbar {
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: var(--primary);
+}
+
+.logo span {
+    color: var(--secondary);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--secondary);
+}
+
+.nav-btn {
+    background: var(--secondary);
+    color: white !important;
+    padding: 13px 20px;
+    border-radius: 5px;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+    linear-gradient(90deg, rgba(5,20,35,.95), rgba(5,20,35,.55)),
+    url('https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=1800&q=85');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-label {
+    color: #ff985e;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.12;
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #ff8746;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #dce5ed;
+    max-width: 620px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 16px 25px;
+    border-radius: 5px;
+    font-weight: 700;
+    display: inline-block;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: var(--secondary);
+    color: white;
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+/* SECTION */
+
+section {
+    padding: 90px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading small {
+    color: var(--secondary);
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    color: var(--primary);
+    margin-top: 12px;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: #64748b;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* STATS */
+
+.stats {
+    background: var(--secondary);
+    color: white;
+    padding: 35px 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    text-align: center;
+    gap: 20px;
+}
+
+.stat h2 {
+    font-size: 35px;
+    margin-bottom: 7px;
+}
+
+.stat p {
+    font-size: 13px;
+    opacity: .9;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-content small {
+    color: var(--secondary);
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.about-content h2 {
+    font-size: 37px;
+    color: var(--primary);
+    margin: 15px 0;
+    line-height: 1.25;
+}
+
+.about-content p {
+    color: #64748b;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.check-list {
+    list-style: none;
+}
+
+.check-list li {
+    margin: 15px 0;
+    font-weight: 600;
+}
+
+.check-list li::before {
+    content: "✓";
+    color: var(--secondary);
+    font-weight: 900;
+    margin-right: 12px;
+}
+
+/* PRODUCTS */
+
+.products {
+    background: #eef2f6;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 9px;
+    overflow: hidden;
+    transition: .3s;
+    border: 1px solid #e5eaf0;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    background: #e5e7eb;
+}
+
+.product-info {
+    padding: 25px;
+}
+
+.product-info h3 {
+    color: var(--primary);
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.product-info p {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.product-info a {
+    color: var(--secondary);
+    font-size: 14px;
+    font-weight: 800;
+}
+
+/* MATERIALS */
+
+.material-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.material-card {
+    padding: 30px 20px;
+    text-align: center;
+    background: white;
+    border: 1px solid #e5eaf0;
+    border-radius: 8px;
+}
+
+.material-card .symbol {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.material-card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.material-card p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* INDUSTRIES */
+
+.industries {
+    background: var(--primary);
+    color: white;
+}
+
+.industries .section-heading h2 {
+    color: white;
+}
+
+.industries .section-heading p {
+    color: #cbd5e1;
+}
+
+.industry-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.industry {
+    background: #1c3d5b;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.industry:hover {
+    background: var(--secondary);
+    transform: translateY(-5px);
+}
+
+.industry .symbol {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.industry h3 {
+    font-size: 16px;
+}
+
+/* WHY US */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.why-card {
+    padding: 30px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #e5eaf0;
+}
+
+.why-card .symbol {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.why-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* CTA */
+
+.cta {
+    background: linear-gradient(110deg,#102c46,#1c496d);
+    color: white;
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.cta p {
+    color: #dbeafe;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-info h2 {
+    font-size: 35px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: #64748b;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.contact-item {
+    margin-bottom: 22px;
+}
+
+.contact-item h4 {
+    color: var(--primary);
+    margin-bottom: 7px;
+}
+
+.contact-item p {
+    margin: 0;
+}
+
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 9px;
+    box-shadow: 0 5px 25px rgba(0,0,0,.06);
+}
+
+.contact-form h3 {
+    color: var(--primary);
+    margin-bottom: 22px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #dbe1e8;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 55px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+footer h3 {
+    margin-bottom: 20px;
+}
+
+footer p, footer a {
+    color: #aab8c7;
+    font-size: 14px;
+    line-height: 2;
+}
+
+footer a:hover {
+    color: var(--secondary);
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #293c4d;
+    padding-top: 20px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 58px;
+    height: 58px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    z-index: 999;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 25px;
+        gap: 22px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .material-grid,
+    .industry-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2,1fr);
+        gap: 30px;
+    }
+}
+
+@media(max-width:600px) {
+    section {
+        padding: 65px 0;
+    }
+
+    .hero {
+        min-height: 570px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section-heading h2,
+    .about-content h2,
+    .contact-info h2 {
+        font-size: 29px;
+    }
+
+    .product-grid,
+    .material-grid,
+    .industry-grid,
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .cta h2 {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+<div class="container navbar">
+
+<a href="#" class="logo">RUBBER<span>TECH.</span></a>
+
+<nav class="nav-links" id="navLinks">
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#products">Products</a>
+<a href="#materials">Materials</a>
+<a href="#industries">Industries</a>
+<a href="#contact" class="nav-btn">Get A Quote</a>
+</nav>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+</div>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+
+<div class="hero-label">PRECISION RUBBER MANUFACTURING</div>
+
+<h1>
+ENGINEERED FOR
+<span>PERFORMANCE.</span>
+BUILT TO LAST.
+</h1>
+
+<p>
+Your trusted manufacturing partner for high-quality rubber products.
+We specialize in precision-engineered rubber components, industrial seals
+and customized rubber solutions for diverse applications.
+</p>
+
+<div class="hero-buttons">
+<a href="#products" class="btn btn-primary">Explore Products →</a>
+<a href="#contact" class="btn btn-outline">Contact Us</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- STATS -->
+
+<div class="stats">
+<div class="container stats-grid">
+
+<div class="stat">
+<h2>100%</h2>
+<p>Quality Focused</p>
+</div>
+
+<div class="stat">
+<h2>OEM</h2>
+<p>Custom Manufacturing</p>
+</div>
+
+<div class="stat">
+<h2>Multi</h2>
+<p>Industry Solutions</p>
+</div>
+
+<div class="stat">
+<h2>B2B</h2>
+<p>Industrial Supply</p>
+</div>
+
+</div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container about-grid">
+
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=85" alt="Industrial manufacturing">
+</div>
+
+<div class="about-content">
+
+<small>ABOUT OUR COMPANY</small>
+
+<h2>Reliable Rubber Manufacturing Solutions</h2>
+
+<p>
+We are a rubber manufacturing company dedicated to producing
+high-quality rubber components for industrial and commercial applications.
+Our product range includes O-rings, oil seals, V seals, diaphragms
+and customized rubber products.
+</p>
+
+<p>
+We focus on product quality, precision manufacturing, reliable
+performance and customer satisfaction.
+</p>
+
+<ul class="check-list">
+<li>Precision-engineered rubber components</li>
+<li>Custom sizes and specifications</li>
+<li>Quality-focused manufacturing</li>
+<li>Industrial and OEM solutions</li>
+<li>Reliable customer support</li>
+</ul>
+
+<br>
+<a href="#contact" class="btn btn-primary">Discuss Your Requirements</a>
+
+</div>
+</div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+<div class="container">
+
+<div class="section-heading">
+<small>OUR PRODUCT RANGE</small>
+<h2>Our Rubber Products</h2>
+<p>
+We manufacture a wide range of industrial rubber products
+designed for sealing, protection and performance.
+</p>
+</div>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1615811361523-6bd03d7748e7?auto=format&fit=crop&w=700&q=80" alt="Rubber O rings">
+<div class="product-info">
+<h3>Rubber O-Rings</h3>
+<p>Precision rubber O-rings designed for sealing applications in hydraulic, pneumatic and industrial systems.</p>
+<a href="#contact">Enquire Now →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=700&q=80" alt="Oil seals">
+<div class="product-info">
+<h3>Oil Seals</h3>
+<p>Industrial oil seals designed to prevent lubricant leakage and protect machinery from dust and contaminants.</p>
+<a href="#contact">Enquire Now →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=700&q=80" alt="Rubber diaphragms">
+<div class="product-info">
+<h3>Rubber Diaphragms</h3>
+<p>Flexible rubber diaphragms for pressure control, valves, pumps and mechanical applications.</p>
+<a href="#contact">Enquire Now →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=700&q=80" alt="V seals">
+<div class="product-info">
+<h3>V-Seals</h3>
+<p>Specialized rubber V-seals providing effective protection against dust, dirt and moisture.</p>
+<a href="#contact">Enquire Now →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=700&q=80" alt="Rubber gaskets">
+<div class="product-info">
+<h3>Rubber Gaskets</h3>
+<p>Custom rubber gaskets for industrial sealing, insulation and leak prevention requirements.</p>
+<a href="#contact">Enquire Now →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=80" alt="Custom rubber moulding">
+<div class="product-info">
+<h3>Custom Rubber Products</h3>
+<p>Customized molded and engineered rubber components according to customer drawings and specifications.</p>
+<a href="#contact">Enquire Now →</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- MATERIALS -->
+
+<section id="materials">
+<div class="container">
+
+<div class="section-heading">
+<small>RAW MATERIAL EXPERTISE</small>
+<h2>Rubber Materials We Work With</h2>
+<p>
+Different applications require different rubber compounds.
+We offer material options based on product specifications and requirements.
+</p>
+</div>
+
+<div class="material-grid">
+
+<div class="material-card">
+<div class="symbol">⚙️</div>
+<h3>NBR</h3>
+<p>Nitrile rubber suitable for oil and fuel resistance applications.</p>
+</div>
+
+<div class="material-card">
+<div class="symbol">🛡️</div>
+<h3>EPDM</h3>
+<p>Suitable for weather, ozone, water and outdoor applications.</p>
+</div>
+
+<div class="material-card">
+<div class="symbol">🔥</div>
+<h3>Silicone</h3>
+<p>Flexible rubber material suitable for high and low temperature applications.</p>
+</div>
+
+<div class="material-card">
+<div class="symbol">🔩</div>
+<h3>Neoprene</h3>
+<p>Versatile rubber material with weather and chemical resistance properties.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- INDUSTRIES -->
+
+<section class="industries" id="industries">
+<div class="container">
+
+<div class="section-heading">
+<small>OUR APPLICATION AREAS</small>
+<h2>Industries We Serve</h2>
+<p>Our rubber components support different industrial sectors and engineering applications.</p>
+</div>
+
+<div class="industry-grid">
+
+<div class="industry">
+<div class="symbol">🚗</div>
+<h3>Automotive Industry</h3>
+</div>
+
+<div class="industry">
+<div class="symbol">🏭</div>
+<h3>Industrial Machinery</h3>
+</div>
+
+<div class="industry">
+<div class="symbol">⚙️</div>
+<h3>Engineering Industry</h3>
+</div>
+
+<div class="industry">
+<div class="symbol">💧</div>
+<h3>Hydraulic & Pneumatic</h3>
+</div>
+
+<div class="industry">
+<div class="symbol">🚜</div>
+<h3>Agricultural Equipment</h3>
+</div>
+
+<div class="industry">
+<div class="symbol">🔧</div>
+<h3>Pumps & Valves</h3>
+</div>
+
+<div class="industry">
+<div class="symbol">🏗️</div>
+<h3>Construction Equipment</h3>
+</div>
+
+<div class="industry">
+<div class="symbol">⚡</div>
+<h3>Electrical Industry</h3>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section>
+<div class="container">
+
+<div class="section-heading">
+<small>WHY CHOOSE US</small>
+<h2>Your Trusted Manufacturing Partner</h2>
+<p>We aim to deliver dependable rubber products and manufacturing solutions.</p>
+</div>
+
+<div class="why-grid">
+
+<div class="why-card">
+<div class="symbol">🎯</div>
+<h3>Precision Manufacturing</h3>
+<p>Products manufactured with attention to dimensions, specifications and application requirements.</p>
+</div>
+
+<div class="why-card">
+<div class="symbol">🏆</div>
+<h3>Quality Commitment</h3>
+<p>Focus on material selection, product consistency and quality-oriented production.</p>
+</div>
+
+<div class="why-card">
+<div class="symbol">🤝</div>
+<h3>Customer Satisfaction</h3>
+<p>Customized solutions, clear communication and dependable business relationships.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+<div class="container">
+<h2>Looking for Quality Rubber Products?</h2>
+<p>
+Tell us your requirements. We can help you find the right rubber component
+for your industrial application.
+</p>
+<a href="#contact" class="btn btn-primary">Request a Quote →</a>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<div class="container">
+
+<div class="section-heading">
+<small>GET IN TOUCH</small>
+<h2>Let's Discuss Your Requirements</h2>
+<p>Contact us for product enquiries, bulk orders and customized manufacturing solutions.</p>
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-info">
+
+<h2>Contact Our Team</h2>
+
+<p>
+Have a requirement for O-rings, oil seals, V-seals,
+diaphragms or custom rubber components?
+Get in touch with us.
+</p>
+
+<div class="contact-item">
+<h4>📍 Factory Address</h4>
+<p>Your Factory Address, City, State, India</p>
+</div>
+
+<div class="contact-item">
+<h4>📞 Phone Number</h4>
+<p>+91 XXXXXXXXXX</p>
+</div>
+
+<div class="contact-item">
+<h4>✉️ Email Address</h4>
+<p>yourcompany@email.com</p>
+</div>
+
+<div class="contact-item">
+<h4>🕒 Business Hours</h4>
+<p>Monday – Saturday | 9:00 AM – 6:00 PM</p>
+</div>
+
+</div>
+
+<form class="contact-form" onsubmit="sendInquiry(event)">
+
+<h3>Send Your Enquiry</h3>
+
+<input type="text" id="name" placeholder="Your Full Name" required>
+
+<input type="text" id="company" placeholder="Company Name">
+
+<input type="email" id="email" placeholder="Your Email Address" required>
+
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<select id="product" required>
+<option value="">Select Product</option>
+<option>Rubber O-Rings</option>
+<option>Oil Seals</option>
+<option>Rubber Diaphragms</option>
+<option>V-Seals</option>
+<option>Rubber Gaskets</option>
+<option>Custom Rubber Products</option>
+<option>Other Requirements</option>
+</select>
+
+<textarea id="message" placeholder="Describe your product requirements, quantity and specifications..." required></textarea>
+
+<button type="submit" class="btn btn-primary">Submit Enquiry →</button>
+
+</form>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+<h3>RUBBER<span style="color:#e76b27">TECH.</span></h3>
+<p>
+Your trusted partner in rubber manufacturing.
+Specializing in industrial rubber components,
+sealing solutions and customized rubber products.
+</p>
+</div>
+
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#products">Products</a>
+<a href="#materials">Materials</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+
+<div>
+<h3>Our Products</h3>
+<div class="footer-links">
+<a href="#products">O-Rings</a>
+<a href="#products">Oil Seals</a>
+<a href="#products">Diaphragms</a>
+<a href="#products">V-Seals</a>
+<a href="#products">Custom Rubber Parts</a>
+</div>
+</div>
+
+</div>
+
+<div class="copyright">
+© 2026 RubberTech Industries. All Rights Reserved.
+</div>
+
+</div>
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+
+<a class="whatsapp" href="https://wa.me/91XXXXXXXXXX" target="_blank" aria-label="WhatsApp">
+✆
+</a>
+
+<script>
+
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("active");
+    });
+});
+
+function sendInquiry(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const company = document.getElementById("company").value;
+    const email = document.getElementById("email").value;
+    const phone = document.getElementById("phone").value;
+    const product = document.getElementById("product").value;
+    const message = document.getElementById("message").value;
+
+    const subject = encodeURIComponent("New Product Enquiry - " + product);
+
+    const body = encodeURIComponent(
+        "Name: " + name +
+        "\nCompany: " + company +
+        "\nEmail: " + email +
+        "\nPhone: " + phone +
+        "\nProduct: " + product +
+        "\nRequirements: " + message
+    );
+
+    window.location.href =
+        "mailto:yourcompany@email.com?subject=" + subject + "&body=" + body;
+}
+
+</script>
+
+</body>
+</html>
