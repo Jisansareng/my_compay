@@ -1,0 +1,313 @@
+
+<style>
+.contact-section {
+  padding: 80px 20px;
+  background: #f5f6f8;
+  font-family: Arial, sans-serif;
+}
+
+.contact-container {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.section-tag {
+  color: #c18b36;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.contact-info h2 {
+  font-size: 36px;
+  color: #17202b;
+  margin: 15px 0;
+}
+
+.contact-info p {
+  color: #606975;
+  line-height: 1.7;
+}
+
+.contact-info h3 {
+  margin-top: 30px;
+  color: #17202b;
+}
+
+.contact-detail {
+  margin-top: 22px;
+}
+
+.contact-detail h4 {
+  margin-bottom: 5px;
+  color: #17202b;
+}
+
+.contact-detail p {
+  margin-top: 5px;
+}
+
+.contact-form-container {
+  background: #fff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.07);
+}
+
+.contact-form-container h3 {
+  font-size: 25px;
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #17202b;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d9dee5;
+  border-radius: 6px;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #c18b36;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+#submitBtn {
+  width: 100%;
+  padding: 15px;
+  background: #c18b36;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#submitBtn:hover {
+  background: #a87324;
+}
+
+#submitBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#formStatus {
+  display: block;
+  min-height: 24px;
+  margin-top: 15px;
+  font-size: 14px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+@media(max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .contact-info h2 {
+    font-size: 29px;
+  }
+
+  .contact-form-container {
+    padding: 25px 18px;
+  }
+}
+</style>
+
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+
+    <div class="contact-info">
+      <span class="section-tag">GET IN TOUCH</span>
+
+      <h2>Let's Discuss Your Requirements</h2>
+
+      <p>
+        Contact us for product enquiries, bulk orders and
+        customized manufacturing solutions.
+      </p>
+
+      <h3>Contact Our Team</h3>
+
+      <p>
+        Have a requirement for O-rings, oil seals, V-seals,
+        diaphragms or custom rubber components?
+        Get in touch with us.
+      </p>
+
+      <div class="contact-detail">
+        <h4>📍 Factory Address</h4>
+        <p>Hirapur, Howrah, WB, India</p>
+      </div>
+
+      <div class="contact-detail">
+        <h4>📞 Phone Number</h4>
+        <p>+91 1134456362</p>
+      </div>
+
+      <div class="contact-detail">
+        <h4>✉️ Email Address</h4>
+        <p>jisansareng@email.com</p>
+      </div>
+
+      <div class="contact-detail">
+        <h4>🕒 Business Hours</h4>
+        <p>Monday – Saturday | 9:00 AM – 4:00 PM</p>
+      </div>
+    </div>
+
+    <div class="contact-form-container">
+      <h3>Send Your Enquiry</h3>
+
+      <form id="enquiryForm">
+
+        <div class="form-group">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name"
+            placeholder="Enter your full name"
+            maxlength="100" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" name="phone"
+            placeholder="Enter your phone number"
+            pattern="[0-9+\-\s]{10,15}" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email"
+            placeholder="Enter your email address" required>
+        </div>
+
+        <div class="form-group">
+          <label for="product">Select Product *</label>
+          <select id="product" name="product" required>
+            <option value="">Select a product</option>
+            <option>Rubber O-Rings</option>
+            <option>Oil Seals</option>
+            <option>Rubber Diaphragms</option>
+            <option>V-Seals</option>
+            <option>Rubber Gaskets</option>
+            <option>Custom Rubber Products</option>
+            <option>Other Requirements</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Your Requirement *</label>
+          <textarea id="message" name="message"
+            rows="5" maxlength="3000"
+            placeholder="Describe your product requirements..."
+            required></textarea>
+        </div>
+
+        <button type="submit" id="submitBtn">
+          Submit Enquiry →
+        </button>
+
+        <p id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<script>
+(function () {
+  const SCRIPT_URL =
+    "https://script.google.com/macros/s/AKfycbw7UxajCaqO26w2OgFzWrkv0eYs45vG59tCTaTNL8wNL_Ue_Y1oElFQszspddWgEf5ihw/exec";
+
+  const form = document.getElementById("enquiryForm");
+  const status = document.getElementById("formStatus");
+  const submitBtn = document.getElementById("submitBtn");
+
+  if (!form || !status || !submitBtn) {
+    console.error("Contact form elements not found.");
+    return;
+  }
+
+  form.addEventListener("submit", async function (event) {
+    event.preventDefault();
+
+    if (!form.reportValidity()) return;
+
+    const data = {
+      name: form.elements["name"].value.trim(),
+      phone: form.elements["phone"].value.trim(),
+      email: form.elements["email"].value.trim(),
+      product: form.elements["product"].value,
+      message: form.elements["message"].value.trim()
+    };
+
+    if (Object.values(data).some(value => !value)) {
+      status.style.color = "red";
+      status.textContent = "Please complete all required fields.";
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Submitting...";
+    status.style.color = "#555";
+    status.textContent = "Sending your enquiry. Please wait...";
+
+    try {
+      await fetch(SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: {
+          "Content-Type": "text/plain;charset=utf-8"
+        },
+        body: JSON.stringify(data)
+      });
+
+      status.style.color = "#b07824";
+      status.textContent =
+        "Your enquiry has been sent. Thank you for contacting us!";
+
+      form.reset();
+
+    } catch (error) {
+      console.error("Submission error:", error);
+
+      status.style.color = "red";
+      status.textContent =
+        "Unable to send your enquiry. Please try again.";
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Submit Enquiry →";
+    }
+  });
+})();
+</script>
